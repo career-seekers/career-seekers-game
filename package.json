@@ -1,0 +1,20 @@
+{
+  "name": "career-seekers-game",
+  "version": "1.0.0",
+  "description": "Детская игра для знакомства с профессиями - киберспорт",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "p5": "^1.7.0",
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.4.5"
+  }
+}
